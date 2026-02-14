@@ -1,0 +1,6 @@
+node_modules
+bun.lock
+.nexora
+packages/*/dist
+templates/*/dist
+.DS_Store

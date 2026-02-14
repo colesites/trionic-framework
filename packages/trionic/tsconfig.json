@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@trionic/core": ["../core/src/index.ts"],
+      "@trionic/ai": ["../ai/src/index.ts"],
+      "@trionic/react": ["../react/src/index.ts"],
+      "@trionic/react/font": ["../react/src/font.ts"],
+      "@trionic/runtime": ["../runtime/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@trionic/cli",
+  "version": "0.1.4",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "trionic": "dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./scaffold": {
+      "types": "./dist/scaffold.d.ts",
+      "import": "./dist/scaffold.js"
+    }
+  },
+  "scripts": {
+    "build": "bun build src/index.ts src/scaffold.ts --outdir dist --target node --format esm --external @trionic/core && tsc -p tsconfig.build.json --emitDeclarationOnly",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "bun run src/index.ts dev"
+  },
+  "dependencies": {
+    "@trionic/core": "^0.1.0"
+  }
+}

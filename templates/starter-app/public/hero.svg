@@ -1,0 +1,13 @@
+<svg width="960" height="420" viewBox="0 0 960 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="420" rx="20" fill="url(#bg)"/>
+  <circle cx="760" cy="110" r="90" fill="#93C5FD" fill-opacity="0.35"/>
+  <circle cx="180" cy="320" r="120" fill="#60A5FA" fill-opacity="0.2"/>
+  <text x="64" y="180" fill="white" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">Trionic</text>
+  <text x="64" y="228" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="24">Next-like routing + first-class AI APIs</text>
+</svg>

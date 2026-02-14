@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-02-13T21:55:21.972Z",
+  "mode": "production",
+  "assets": {
+    "clientMain": "/_trionic/client/main.js"
+  },
+  "routes": {
+    "pages": [
+      {
+        "id": "page_2",
+        "kind": "page",
+        "routePath": "/blog/:slug",
+        "regexSource": "^/blog/([^/]+)/?$",
+        "paramNames": [
+          "slug"
+        ],
+        "file": "app/blog/[slug]/page.tsx",
+        "layouts": [
+          "app/layout.tsx"
+        ],
+        "errorFile": "app/error.tsx",
+        "loadingFile": "app/loading.tsx",
+        "isClient": false,
+        "serverFile": "app/blog/[slug]/page.js",
+        "layoutServerFiles": [
+          "app/layout.js"
+        ],
+        "errorServerFile": "app/error.js",
+        "loadingServerFile": "app/loading.js"
+      },
+      {
+        "id": "page_1",
+        "kind": "page",
+        "routePath": "/about",
+        "regexSource": "^/about/?$",
+        "paramNames": [],
+        "file": "app/about/page.tsx",
+        "layouts": [
+          "app/layout.tsx"
+        ],
+        "errorFile": "app/error.tsx",
+        "loadingFile": "app/loading.tsx",
+        "isClient": false,
+        "serverFile": "app/about/page.js",
+        "layoutServerFiles": [
+          "app/layout.js"
+        ],
+        "errorServerFile": "app/error.js",
+        "loadingServerFile": "app/loading.js"
+      },
+      {
+        "id": "page_0",
+        "kind": "page",
+        "routePath": "/",
+        "regexSource": "^/$",
+        "paramNames": [],
+        "file": "app/page.tsx",
+        "layouts": [
+          "app/layout.tsx"
+        ],
+        "errorFile": "app/error.tsx",
+        "loadingFile": "app/loading.tsx",
+        "isClient": false,
+        "serverFile": "app/page.js",
+        "layoutServerFiles": [
+          "app/layout.js"
+        ],
+        "errorServerFile": "app/error.js",
+        "loadingServerFile": "app/loading.js"
+      }
+    ],
+    "api": [
+      {
+        "id": "api_2",
+        "kind": "api",
+        "routePath": "/api/ai/chat",
+        "regexSource": "^/api/ai/chat/?$",
+        "paramNames": [],
+        "file": "app/api/ai/chat/route.ts",
+        "layouts": [],
+        "isClient": false,
+        "serverFile": "app/api/ai/chat/route.js",
+        "layoutServerFiles": []
+      },
+      {
+        "id": "api_0",
+        "kind": "api",
+        "routePath": "/api/hello",
+        "regexSource": "^/api/hello/?$",
+        "paramNames": [],
+        "file": "app/api/hello/route.ts",
+        "layouts": [],
+        "isClient": false,
+        "serverFile": "app/api/hello/route.js",
+        "layoutServerFiles": []
+      },
+      {
+        "id": "api_1",
+        "kind": "api",
+        "routePath": "/api/contact",
+        "regexSource": "^/api/contact/?$",
+        "paramNames": [],
+        "file": "app/api/contact/route.ts",
+        "layouts": [],
+        "isClient": false,
+        "serverFile": "app/api/contact/route.js",
+        "layoutServerFiles": []
+      }
+    ],
+    "middlewareFile": "middleware.ts"
+  }
+}

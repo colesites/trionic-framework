@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "sources": ["../../middleware.ts"],
+  "sourcesContent": [
+    "export default async function middleware(request: Request): Promise<Response | void> {\n  const url = new URL(request.url);\n  if (url.pathname === \"/api/ping\") {\n    return Response.json({ ok: true, framework: \"trionic\" });\n  }\n\n  return undefined;\n}\n"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;AAAA,eAA8B,UAAU,CAAC,SAA4C;AAAA,EACnF,MAAM,MAAM,IAAI,IAAI,QAAQ,GAAG;AAAA,EAC/B,IAAI,IAAI,aAAa,aAAa;AAAA,IAChC,OAAO,SAAS,KAAK,EAAE,IAAI,MAAM,WAAW,UAAU,CAAC;AAAA,EACzD;AAAA,EAEA;AAAA;",
+  "debugId": "C9BAC0AE12CA3DC864756E2164756E21",
+  "names": []
+}
